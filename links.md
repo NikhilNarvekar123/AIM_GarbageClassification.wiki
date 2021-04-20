@@ -1,1 +1,1 @@
-Welcome to the AIM_GarbageClassification wiki!
+https://www.kaggle.com/nikhil769/ais-notebook-2-electric-boogaloo/edit
